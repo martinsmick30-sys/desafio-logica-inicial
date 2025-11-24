@@ -1,4 +1,4 @@
-// Requisito: Utilizar Variáveis
+// primeiro passo: declarando Variáveis
 const herois = [
     { nome: "Arqueiro Sombrio", xp: 500 },     // Ferro
     { nome: "Guerreiro Brilhante", xp: 1500 }, // Bronze
@@ -10,18 +10,18 @@ const herois = [
     { nome: "Criatura Divina", xp: 10001 }     // Radiante
 ];
 
-// Requisito: Utilizar Laços de Repetição
+// segundo passo: Utilizar Laços de Repetição
 for (const heroi of herois) {
     // Variáveis que armazenam o nome e a XP do herói atual
     const nome = heroi.nome;
     const xp = heroi.xp;
     let nivel = ""; // Variável para armazenar o nível
 
-    // Requisito: Utilizar Estruturas de Decisões e Operadores
+    // terceiro passo: Utilizar Estruturas de Decisões e Operadores
     if (xp < 1000) {
         nivel = "Ferro";
     } else if (xp >= 1001 && xp <= 2000) {
-        // Requisito: Utilizar Operadores (&&)
+        // quarto passo: Utilizar Operadores (&&)
         nivel = "Bronze";
     } else if (xp >= 2001 && xp <= 5000) {
         nivel = "Prata";
@@ -37,6 +37,6 @@ for (const heroi of herois) {
         nivel = "Radiante";
     } 
 
-    // Requisito: Saída - Exibir a mensagem final
+    // sexto passo: Saída - Exibir a mensagem final
     console.log(`O Herói de nome **${nome}** está no nível de **${nivel}**`);
 }
